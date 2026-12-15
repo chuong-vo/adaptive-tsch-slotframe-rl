@@ -1,0 +1,8 @@
+*
+!contiki-ng
+!SDWSN-controller
+!setup_rl_env.sh
+!requirements-rl.txt
+!run_trend_sweep.py
+!run_long_run_with_seed.sh
+!reproduction
