@@ -25,6 +25,7 @@ target/
 /SDWSN-controller/tutorials/reinforcement-learning/long-run/output/
 /SDWSN-controller/tutorials/reinforcement-learning/long-run/logs/
 /tensorlog/
+# Local reproduction outputs and logs
 /runs/
 /artifacts/
 /smoke/
